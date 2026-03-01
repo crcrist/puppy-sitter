@@ -51,11 +51,6 @@ Just as a dog walker manages multiple dogs at once, Dog Walker lets you manage m
 - Quick project management and AI assistance across multiple projects
 - Development tool for developers with a local workspace
 
-**Before pushing to GitHub:**
-1. Ensure no API keys are committed (check `.gitignore` has `.env`)
-2. Test that your workspace paths work correctly
-3. Review your API key handling
-
 ## Installation
 
 ### Prerequisites
@@ -222,33 +217,6 @@ All user-generated content is escaped before rendering.
 - `--prompt` flag ensures non-interactive mode
 - Processes are killable via Stop button
 
-## Adding a Video to README
-
-Yes! GitHub supports videos in README files via two methods:
-
-### Method 1: GIF (Easiest)
-
-1. Record a GIF or screen recording
-2. Place it in `docs/demo.gif`
-3. Add to README:
-```markdown
-![Dog Walker Demo](docs/demo.gif)
-```
-
-### Method 2: Video File
-
-1. Upload video to YouTube or similar
-2. Embed with markdown:
-```markdown
-[![Watch Demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
-```
-
-### Recording Tools
-
-- **OBS Studio** - Free and powerful
-- **LICEcap** - Lightweight GIF recording
-- **Windows Game Bar** - Built into Windows (Win+G)
-
 ## Environment Variables
 
 ```bash
@@ -302,10 +270,6 @@ Feel free to open issues or PRs! This is a personal project, but feedback is wel
 ## License
 
 MIT License - Use however you'd like, but at your own risk (especially for security-sensitive use cases).
-
-## Author
-
-Made by [your-username] - A lightweight project management tool for multi-project workflows.
 
 ---
 
