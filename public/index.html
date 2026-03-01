@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Walker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M10 3H6a2 2 0 00-2 2v14c0 1.1.9 2 2 2h4M16 3h2a2 2 0 012 2v3M14 21h6M17 18v6M10 12H3M10 8H5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Dog Walker</span>
+      </div>
+      <div class="header-stats">
+        <span class="stat"><strong id="stat-agents">—</strong> <span>agents</span></span>
+        <span class="stat-sep"></span>
+        <span class="stat"><strong id="stat-pending">—</strong> <span>pending</span></span>
+        <span class="stat-sep"></span>
+        <span class="stat questions"><strong id="stat-questions">—</strong> <span>questions</span></span>
+        <div class="live-indicator">
+          <span class="live-dot" id="live-dot"></span>
+          <span id="live-label">connecting</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid" id="grid">
+      <div class="loading">
+        <div class="spinner"></div>
+        <span>Loading projects...</span>
+      </div>
+    </div>
+  </main>
+
+  <div id="hidden-tray"></div>
+  <script src="app.js"></script>
+</body>
+</html>
